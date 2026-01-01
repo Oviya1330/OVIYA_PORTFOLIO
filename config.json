@@ -1,0 +1,118 @@
+{
+  "personal": {
+    "name": "Oviya Gnanasekar",
+    "title": "Data Scientist | Machine Learning | AI | FinTech | Healthcare | Media | Telecom | Analytics",
+    "email": "oviyagnanasekar333@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/oviya13/",
+    "description": "I am a Data Scientist with 3+ years of experience building machine learning, deep learning, and data engineering solutions across fintech, digital assets, and enterprise analytics. I specialize in transforming large-scale data into production-ready ML systems using cloud platforms and MLOps best practices."
+  },
+  "experience": [
+    {
+      "company": "Fidelity Investments",
+      "role": "Data Scientist",
+      "duration": "Aug 2024 – Dec 2025",
+      "location": "Massachusetts, USA",
+      "tasks": [
+        "Built predictive ML models to forecast blockchain gas fees, congestion, and transaction failure risk across Layer-2 networks.",
+        "Developed scalable ETL pipelines using PySpark, Airflow, Snowflake, AWS S3, and Web3.py.",
+        "Implemented anomaly detection systems to flag abnormal wallet and network activity.",
+        "Designed real-time SQL dashboards to monitor TPS, latency, and gas efficiency."
+      ]
+    },
+    {
+      "company": "C10 Labs",
+      "role": "Data Scientist",
+      "duration": "Mar 2024 – Jul 2024",
+      "location": "Massachusetts, USA",
+      "tasks": [
+        "Built document ingestion and AI automation pipelines using GCP and Flask.",
+        "Deployed containerized KPI tracking applications for early-stage startups.",
+        "Automated CI/CD pipelines using GitHub Actions.",
+        "Advised startups on MVP development and AI-driven product strategy."
+      ]
+    },
+    {
+      "company": "Accenture",
+      "role": "Junior Data Scientist",
+      "duration": "Jun 2021 – Aug 2023",
+      "location": "India",
+      "tasks": [
+        "Led customer churn prediction initiatives using Azure ML, Python, and Power BI.",
+        "Developed and deployed predictive analytics and ML decision frameworks.",
+        "Applied NLP and deep learning models for sentiment analysis and forecasting."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Machine Learning & AI",
+      "items": "Regression, Classification, Clustering, Time Series, Anomaly Detection, NLP, LLMs, RAG, Transformers, CNN, RNN"
+    },
+    {
+      "category": "Data Engineering & MLOps",
+      "items": "Airflow, Spark, Databricks, Snowflake, Kafka, Docker, Kubernetes, CI/CD"
+    },
+    {
+      "category": "Cloud & Tools",
+      "items": "AWS, Azure, GCP, Power BI, Tableau, SQL, Python, PySpark"
+    },
+    {
+      "category": "Certifications",
+      "items": "AWS AI Practitioner, Microsoft Azure Data Engineer, LEAD 360"
+    }
+  ],
+  "projects": [
+    {
+      "name": "End-to-End Price Predictor (MLOps)",
+      "description": "Real-world ML pipeline covering data preprocessing, feature engineering, experimentation, tracking, and deployment.",
+      "link": "https://github.com/Oviya1330/house-price-predictor"
+    },
+    {
+      "name": "Azure Lakehouse Project",
+      "description": "End-to-end data engineering solution using Azure Data Lake, Databricks, and analytics dashboards.",
+      "link": "https://github.com/Oviya1330/AZURE-LAKEHOUSE-PROJECT"
+    },
+    {
+      "name": "Mobile Classification in AWS SageMaker",
+      "description": "Machine learning classification model trained and deployed using AWS SageMaker.",
+      "link": "https://github.com/Oviya1330/mobile_classification_in_sagemaker"
+    },
+    {
+      "name": "Tweet Sentiment Analysis",
+      "description": "NLP pipeline for sentiment analysis on Twitter data using machine learning techniques.",
+      "link": "https://github.com/Oviya1330/Tweet-Analysis"
+    },
+    {
+      "name": "ICU Management System",
+      "description": "Python-based application for ICU workflow and patient data management.",
+      "link": "https://github.com/Oviya1330/ICU-Management-System"
+    },
+    {
+      "name": "LMS Automation Project",
+      "description": "Automation for learning management system workflows and tasks.",
+      "link": ""
+    },
+    {
+      "name": "Stock Price Prediction with MLOps",
+      "description": "Stock market forecasting pipeline with Airflow, DVC, and cloud deployment for automated financial prediction workflows.",
+      "link": "https://github.com/IE7374-MachineLearningOperations/StockPricePrediction"
+    }
+  ],
+  "research": [
+    {
+      "title": "Image Processing based Animal Intrusion Detection System in Agricultural Field using Deep Learning",
+      "publication": "IEEE Conference Publication",
+      "link": "https://ieeexplore.ieee.org/document/10527719"
+    },
+    {
+      "title": "Advanced Semiconductor Classifiers using Machine Learning Techniques",
+      "publication": "Springer Book Chapter Publication",
+      "link": "https://ieeexplore.ieee.org/abstract/document/10083525"
+    },
+    {
+      "title": "XGBoost-based Prediction and Evaluation Model for Industrial Sector",
+      "publication": "Research-oriented machine learning project focusing on gradient boosting models for industrial prediction and evaluation.",
+      "link": "https://link.springer.com/chapter/10.1007/978-981-99-1479-1_22"
+    }
+  ]
+}
