@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oviya Gnanasekar | AI Engineer</title>
+<meta name="description" content="Portfolio of Oviya Gnanasekar, AI/ML engineer building RAG, agentic AI, LLM fine-tuning and MLOps systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fa;--card:#fff;--ink:#1b2433;--muted:#5b6678;--line:#e1e5ec;--accent:#2457c5;--tint:#e9effb;
+--font:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--font)}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1040px;margin:0 auto;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.bar b{font-weight:700}
+.bar nav{display:flex;gap:22px;flex-wrap:wrap}
+.bar nav a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:500}
+.bar nav a:hover{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.hero{background:var(--card);border-bottom:1px solid var(--line)}
+.hero .wrap{padding-top:64px;padding-bottom:64px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.1;margin:0 0 14px;letter-spacing:-.02em}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.roles span{background:var(--tint);color:var(--accent);font-weight:600;font-size:.85rem;padding:4px 12px;border-radius:999px}
+.hero p.d{max-width:70ch;font-size:1.08rem;color:var(--muted);margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 20px;border-radius:6px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-weight:600;font-size:.95rem}
+.btn.fill{background:var(--accent);color:#fff}
+.btn:hover{opacity:.88}
+section{padding:64px 0 0}
+h2{font-size:1.6rem;margin:0 0 28px;letter-spacing:-.01em}
+.tl{position:relative;padding-left:28px;border-left:2px solid var(--line);margin-left:6px}
+.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:24px 28px;margin-bottom:24px}
+.job::before{content:"";position:absolute;left:-37px;top:30px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.job .top{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;margin-bottom:12px}
+.job h3{margin:0;font-size:1.15rem}
+.job .co{color:var(--accent);font-weight:600}
+.job .meta{color:var(--muted);font-size:.9rem;text-align:right}
+.job ul{margin:0;padding-left:1.15em}
+.job li{margin-bottom:8px}
+.job li::marker{color:var(--accent)}
+.job b{font-weight:600}
+.sk{display:grid;grid-template-columns:240px 1fr;gap:10px 28px;padding:18px 0;border-top:1px solid var(--line)}
+.sk:first-child{border-top:0;padding-top:0}
+.sk h3{margin:0;font-size:.98rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--card);border:1px solid var(--line);padding:3px 12px;border-radius:6px;font-size:.88rem}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.pj{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px 24px;display:flex;flex-direction:column;gap:8px}
+.pj h3{margin:0;font-size:1.05rem}
+.pj p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+.pj .pub{color:var(--accent);font-weight:600;font-size:.85rem;flex:0}
+.pj a{font-weight:600;font-size:.92rem;text-decoration:none}
+.pj a:hover{text-decoration:underline}
+footer{margin-top:80px;background:var(--card);border-top:1px solid var(--line)}
+footer .wrap{padding-top:44px;padding-bottom:44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer h2{margin:0 0 6px}
+footer p{margin:0;color:var(--muted)}
+footer .links{display:flex;gap:12px;flex-wrap:wrap}
+.copy{text-align:center;color:var(--muted);font-size:.85rem;padding:0 24px 28px;background:var(--card)}
+@media (max-width:780px){
+.grid,.sk{grid-template-columns:1fr}
+.job{padding:20px}
+.job .meta{text-align:left}
+.hero .wrap{padding-top:44px;padding-bottom:44px}
+}
+</style>
+</head>
+<body>
+<header class="bar"><div class="in">
+<b id="brand">Oviya Gnanasekar</b>
+<nav aria-label="Sections"><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<div class="hero" id="about"><div class="wrap">
+<h1 id="name"></h1>
+<div class="roles" id="roles"></div>
+<p class="d" id="desc"></p>
+<div class="cta" id="cta"></div>
+</div></div>
+
+<main class="wrap" id="app">
+<section id="experience"><h2>Experience</h2><div class="tl" id="exp"></div></section>
+<section id="skills"><h2>Skills &amp; certifications</h2><div id="skl"></div></section>
+<section id="projects"><h2>Projects</h2><div class="grid" id="prj"></div></section>
+<section id="research"><h2>Research &amp; publications</h2><div class="grid" id="res"></div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<div><h2>Get in touch</h2><p>Open to conversations about AI engineering roles and collaborations.</p></div>
+<div class="links" id="foot"></div>
+</div></footer>
+<div class="copy">&copy; 2026 Oviya Gnanasekar</div>
+
+<script>
+var GITHUB="https://github.com/Oviya1330";
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function metrics(s){
+  return esc(s).replace(/(\$[\d.,]+[MK]?|\d[\d,.]*\+?(?:\s?(?:%|ms|TB|K|hours?|days?|weeks?|FTE))?)/g,"<b>$1</b>");
+}
+function split(s){return s.split(/,\s*(?![^()]*\))/)}
+function link(u,l){return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+l+' &rarr;</a>':''}
+
+fetch("config.json").then(function(r){return r.json()}).then(render).catch(function(){
+  document.getElementById("app").insertAdjacentHTML("afterbegin","<p>Could not load config.json. Check that it sits next to index.html and is valid JSON.</p>");
+});
+
+function render(c){
+  var p=c.personal;
+  document.title=p.name+" | "+p.title.split("|")[0].trim();
+  document.getElementById("brand").textContent=p.name;
+  document.getElementById("name").textContent=p.name;
+  document.getElementById("roles").innerHTML=p.title.split("|").map(function(x){return "<span>"+esc(x.trim())+"</span>"}).join("");
+  document.getElementById("desc").textContent=p.description;
+  var btns='<a class="btn fill" href="mailto:'+esc(p.email)+'">Email me</a>'+
+    '<a class="btn" href="'+esc(p.linkedin)+'" target="_blank" rel="noopener">LinkedIn</a>'+
+    '<a class="btn" href="'+GITHUB+'" target="_blank" rel="noopener">GitHub</a>';
+  document.getElementById("cta").innerHTML=btns;
+  document.getElementById("foot").innerHTML=btns;
+
+  document.getElementById("exp").innerHTML=c.experience.map(function(e){
+    return '<article class="job"><div class="top"><div><h3>'+esc(e.role)+'</h3><div class="co">'+esc(e.company)+'</div></div><div class="meta">'+esc(e.duration)+'<br>'+esc(e.location)+'</div></div><ul>'+
+      e.tasks.map(function(t){return "<li>"+metrics(t)+"</li>"}).join("")+"</ul></article>";
+  }).join("");
+
+  document.getElementById("skl").innerHTML=c.skills.map(function(s){
+    return '<div class="sk"><h3>'+esc(s.category)+'</h3><div class="chips">'+split(s.items).map(function(x){return "<span>"+esc(x)+"</span>"}).join("")+"</div></div>";
+  }).join("");
+
+  document.getElementById("prj").innerHTML=c.projects.map(function(x){
+    return '<div class="pj"><h3>'+esc(x.name)+"</h3><p>"+esc(x.description)+"</p>"+link(x.link,"View project")+"</div>";
+  }).join("");
+
+  document.getElementById("res").innerHTML=c.research.map(function(x){
+    return '<div class="pj"><h3>'+esc(x.title)+'</h3><p>'+esc(x.publication)+"</p>"+link(x.link,"Read paper")+"</div>";
+  }).join("");
+}
+</script>
+</body>
+</html>
