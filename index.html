@@ -1,141 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    body { margin: 0; font-family: 'Inter', sans-serif; color: #1f2937; background: #f9fafb; line-height: 1.6; }
-    header { background: linear-gradient(135deg, #0f172a, #1e293b); color: white; padding: 4rem 2rem; text-align: center; }
-    header h1 { font-size: 2.8rem; margin-bottom: 0.5rem; }
-    header p { font-size: 1.1rem; opacity: 0.9; }
-    nav { margin-top: 1.5rem; }
-    nav a { color: #93c5fd; margin: 0 12px; text-decoration: none; font-weight: 500; }
-    section { max-width: 1100px; margin: 4rem auto; padding: 0 2rem; }
-    h2 { font-size: 2rem; margin-bottom: 1rem; color: #0f172a; }
-    .card { background: white; border-radius: 16px; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
-    ul { padding-left: 1.2rem; }
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
-    .footer { text-align: center; padding: 2rem; background: #0f172a; color: #cbd5f5; }
-    a.btn { display: inline-block; margin-top: 1rem; padding: 0.6rem 1.2rem; border-radius: 999px; background: #2563eb; color: white; text-decoration: none; font-weight: 500; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oviya Gnanasekar | AI Engineer</title>
+<meta name="description" content="Oviya Gnanasekar is an AI/ML engineer building production RAG, agentic AI, LLM fine-tuning and MLOps systems for aerospace, healthcare and enterprise technology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eef1f5;--ink:#14213d;--muted:#52607a;--rule:#c5cddb;--accent:#1f4fd8;--chip:#e0e6f0;
+--serif:"Source Serif 4",Georgia,serif;--sans:"Source Sans 3",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--paper:#0f1626;--ink:#e6ebf5;--muted:#9aa7c0;--rule:#2a3552;--accent:#7ea2ff;--chip:#1a2440}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans)}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:260px 1fr;gap:64px}
+aside{position:sticky;top:0;align-self:start;padding:56px 0}
+aside h1{font:700 2.1rem/1.1 var(--serif);margin:0 0 8px}
+aside .role{color:var(--muted);margin:0 0 28px}
+nav{display:flex;flex-direction:column;gap:6px;margin-bottom:28px;border-left:2px solid var(--rule)}
+nav a{color:var(--ink);text-decoration:none;padding:2px 14px}
+nav a:hover{color:var(--accent);border-left:2px solid var(--accent);margin-left:-2px}
+.links{display:flex;flex-direction:column;gap:4px;font-size:.95rem}
+main{padding:56px 0 80px}
+section{padding-bottom:56px}
+h2{font:700 1.5rem/1.2 var(--serif);margin:0 0 20px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+h3{font:600 1.1rem/1.3 var(--sans);margin:0}
+.job{display:grid;grid-template-columns:130px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.job:last-child{border-bottom:0}
+.when{color:var(--muted);font-size:.92rem}
+.org{color:var(--muted);margin:2px 0 10px}
+ul{margin:0;padding-left:1.1em}
+li{margin-bottom:8px}
+li::marker{color:var(--accent)}
+.skills dt{font-weight:600;margin-top:16px}
+.skills dd{margin:2px 0 0;color:var(--muted)}
+.proj{padding:14px 0;border-bottom:1px solid var(--rule)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.tags span{background:var(--chip);padding:2px 10px;border-radius:3px;font-size:.85rem}
+@media (max-width:820px){
+.wrap{grid-template-columns:1fr;gap:0}
+aside{position:static;padding:32px 0 0}
+nav{flex-direction:row;flex-wrap:wrap;border:0;gap:4px 16px}
+nav a{padding:0}
+nav a:hover{border:0;margin:0}
+.job{grid-template-columns:1fr;gap:4px}
+}
+</style>
 </head>
 <body>
-
-<header>
-  <h1 id="name"></h1>
-  <p id="title"></p>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#research">Research</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-
+<div class="wrap">
+<aside>
+<h1>Oviya Gnanasekar</h1>
+<p class="role">AI Engineer and Machine Learning Engineer, working on generative AI and agentic systems. Nashville, TN.</p>
+<nav aria-label="Sections">
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</nav>
+<div class="links">
+<a href="mailto:oviyagnanasekar08@gmail.com">oviyagnanasekar08@gmail.com</a>
+<a href="https://linkedin.com/in/oviya13">LinkedIn</a>
+<a href="https://github.com/Oviya1330">GitHub</a>
+</div>
+</aside>
+<main>
 <section id="about">
-  <div class="card">
-    <h2>About Me</h2>
-    <p id="about-text"></p>
-  </div>
+<h2>About</h2>
+<p>I&rsquo;m an AI/ML engineer with 4 years of experience building production generative AI, agentic AI and machine learning systems in Python for aerospace, healthcare and enterprise technology.</p>
+<p>My focus is Retrieval-Augmented Generation (RAG), multi-agent systems (LangGraph, AutoGen), tool calling and Model Context Protocol (MCP), LLM fine-tuning (QLoRA, PEFT) and LLM evaluation (LLM-as-judge, RAGAS).</p>
+<p>I&rsquo;m embedded with GE Aerospace as a client-facing engineer, shipping LLM-powered data governance products for data quality rule generation, ODCS data contracts and Critical Data Element (CDE) extraction, alongside RAG and predictive maintenance systems on AWS. Before that I worked on clinical NLP and MLOps on Azure, and on forecasting, computer vision and A/B testing as a data scientist.</p>
 </section>
 
 <section id="experience">
-  <h2>Experience</h2>
-  <div id="experience-list"></div>
+<h2>Experience</h2>
+
+<article class="job">
+<div class="when">May 2026 &ndash; Present<br>Remote</div>
+<div>
+<h3>AI Engineer</h3>
+<p class="org">Wissen Infotech Inc., client: GE Aerospace</p>
+<ul>
+<li>Architected a Python RAG platform (LlamaIndex, LangChain, Amazon Bedrock) over 15,000+ technical manuals, using hybrid retrieval (dense vector + BM25), Pinecone, pgvector and Cohere Rerank. It serves 350+ daily active engineers at sub-200 ms latency and cut query resolution from 1&ndash;2 days to under 4 hours.</li>
+<li>Built Process Builder, a multimodal extraction pipeline that turns large PDFs, scans, diagrams and tables into machine-readable business process definitions using LLMs and Pydantic structured outputs. It reaches 0.88 field-level F1 and cut documentation effort from 8 hours to 2 hours per process.</li>
+<li>Automated data governance with LLM-powered engines that extract Critical Data Elements and translate data quality standards into executable validation rules across 8 quality dimensions. It covers 350+ CDEs and 60+ datasets and cut rule authoring from 12 hours to 2 hours per dataset.</li>
+<li>Developed Data Contract Studio features that auto-generate Open Data Contract Standard (ODCS) v3.1 contracts covering schema, semantics, data quality and SLAs, standardizing data handoffs across 6 teams and 25+ data products.</li>
+<li>Orchestrated multi-agent workflows with LangGraph and AutoGen, plus tool calling and MCP tool servers, for FAA compliance document review. Review cycles dropped from 3 weeks to 4 days across 4 programs, with AI governance guardrails and hallucination mitigation.</li>
+<li>Fine-tuned Llama 3.1 on 320K maintenance logs with QLoRA (PEFT), raising fault-classification F1 from 0.67 to 0.82 across 6 turbine engine categories. Set up LLMOps with LLM-as-judge evaluation, RAGAS retrieval scoring, LangSmith prompt versioning and 4-bit quantization.</li>
+<li>Productionized predictive maintenance on Amazon SageMaker, pairing XGBoost with LSTM networks to detect turbine anomalies 48 hours ahead across 400+ engine components, an estimated $1.1M annual downtime reduction. CI/CD through GitHub Actions, AWS CodePipeline and SageMaker Model Registry to Kubernetes cut release cycles from 14 days to 3.</li>
+</ul>
+</div>
+</article>
+
+<article class="job">
+<div class="when">May 2024 &ndash; Aug 2025<br>Detroit, MI</div>
+<div>
+<h3>Machine Learning Engineer</h3>
+<p class="org">Magellan Health</p>
+<ul>
+<li>Built clinical NLP models (Hugging Face Transformers, ClinicalBERT) for named entity recognition across 14 clinical entity types in behavioral health notes, processing 90,000+ patient records monthly through HIPAA-compliant pipelines.</li>
+<li>Designed a member risk stratification system with XGBoost and LightGBM ensembles trained on 2 years of claims and encounter data. It flagged 8,400 high-risk members for proactive intervention in the first quarter, served through a FastAPI REST API to the EHR integration layer.</li>
+<li>Implemented ML pipelines on Azure ML with MLflow tracking, automated hyperparameter optimization and PySpark feature engineering over 1.2 TB of monthly data, cutting the model development lifecycle from 6 weeks to 11 days.</li>
+<li>Added model monitoring with Evidently AI drift reports and Azure Monitor alerting, shortening drift response from 3 weeks to 72 hours. Deployed Docker inference services on Azure Kubernetes Service handling 80+ requests per minute at peak.</li>
+</ul>
+</div>
+</article>
+
+<article class="job">
+<div class="when">Aug 2021 &ndash; Jul 2023<br>India</div>
+<div>
+<h3>Data Scientist</h3>
+<p class="org">Dell Technologies</p>
+<ul>
+<li>Turned 8 business hypotheses into A/B testing frameworks (SciPy: t-test, chi-square, Mann-Whitney U). The findings informed 3 product roadmap decisions contributing to $2.6M in revenue improvement.</li>
+<li>Predicted churn for 3.2M customers with a Random Forest model, recovering $2.0M in annual subscription revenue through targeted retention campaigns.</li>
+<li>Forecasted demand across 40+ global SKUs using ARIMA and Prophet, reducing excess inventory holding costs by $1.8M annually.</li>
+<li>Built ETL pipelines on Apache Spark and Hadoop HDFS that consolidated 14 source systems into one data warehouse, cutting reporting latency from 48 hours to 4 hours for 12 executive stakeholders.</li>
+<li>Automated hardware defect detection with a TensorFlow CNN and OpenCV, flagging 280 defective units per 8-hour shift and reducing manual inspection staffing from 24 FTE to 8 FTE.</li>
+</ul>
+</div>
+</article>
 </section>
 
 <section id="skills">
-  <h2>Skills & Certifications</h2>
-  <div class="skills-grid" id="skills-grid"></div>
+<h2>Skills &amp; Certifications</h2>
+<dl class="skills">
+<dt>Python and programming</dt><dd>Python, SQL, PySpark, Pandas, NumPy, SciPy, Pydantic, FastAPI, REST APIs, OpenCV</dd>
+<dt>Generative and agentic AI</dt><dd>LLMs, RAG, agentic AI, multi-agent systems, Model Context Protocol (MCP), tool and function calling, prompt engineering, structured outputs, multimodal document extraction, hybrid retrieval, semantic search</dd>
+<dt>LLM fine-tuning, evaluation and LLMOps</dt><dd>QLoRA, PEFT, LLM evaluation, LLM-as-judge, RAGAS, LangSmith, hallucination mitigation, AI guardrails, model quantization</dd>
+<dt>ML and AI frameworks</dt><dd>PyTorch, TensorFlow, Hugging Face Transformers, LangChain, LangGraph, LlamaIndex, AutoGen, XGBoost, LightGBM, scikit-learn, spaCy</dd>
+<dt>Cloud and MLOps</dt><dd>AWS (SageMaker, Bedrock), Azure (Azure ML, AKS), GCP, Databricks, Docker, Kubernetes, MLflow, CI/CD, GitHub Actions</dd>
+<dt>Data governance and engineering</dt><dd>AI governance, responsible AI, data quality rules, data contracts, ODCS, Critical Data Elements, data lineage, ETL pipelines, Apache Spark, Hadoop</dd>
+<dt>Databases and vector search</dt><dd>Pinecone, pgvector, FAISS, ChromaDB, vector embeddings, PostgreSQL, MongoDB, Elasticsearch</dd>
+<dt>ML domains and methods</dt><dd>NLP, clinical NLP, computer vision, predictive modeling, predictive maintenance, time series forecasting, A/B testing, feature engineering, model monitoring, drift detection</dd>
+<dt>Certifications</dt>
+<dd>AWS Certified Machine Learning Engineer &ndash; Associate (Feb 2026 &ndash; Feb 2029)<br>AWS Certified AI Practitioner (Mar 2025 &ndash; Mar 2028)</dd>
+</dl>
 </section>
 
 <section id="projects">
-  <h2>Projects</h2>
-  <div id="projects-list"></div>
+<h2>Projects</h2>
+<div class="proj">
+<h3>Real-Time Sensitive Data Redaction System</h3>
+<div class="tags"><span>Python</span><span>Computer Vision</span><span>OCR</span><span>Open source</span></div>
+<p>An open-source, context-aware system that processes videos and screen recordings frame by frame, detects sensitive text such as credentials and API keys through OCR, and redacts only those regions while preserving video quality.</p>
+</div>
+<div class="proj">
+<h3>WishON: Offline Accessibility Assistant</h3>
+<div class="tags"><span>Gemma 3n</span><span>Google AI Edge</span><span>MediaPipe</span><span>Multimodal AI</span></div>
+<p>A fully offline, on-device multimodal mobile app built on Gemma 3n. It describes scenes and obstacles for visually impaired users and captions speech and ambient sound for hearing-impaired users, with multilingual support and crisis detection. Co-developed.</p>
+</div>
 </section>
 
-<section id="research">
-  <h2>Research & Publications</h2>
-  <div id="research-list"></div>
+<section id="education">
+<h2>Education</h2>
+<div class="proj"><h3>Master of Science in Data Science</h3><p class="org">Northeastern University, Boston, MA &middot; Sep 2023 &ndash; Dec 2025</p></div>
+<div class="proj"><h3>Bachelor of Engineering, Electronics and Communication Engineering</h3><p class="org">Sri Venkateswara College of Engineering, India &middot; 2019 &ndash; 2023</p></div>
 </section>
 
 <section id="contact">
-  <div class="card">
-    <h2>Contact</h2>
-    <p>Email: <span id="email"></span></p>
-    <p>LinkedIn: <a id="linkedin" target="_blank"></a></p>
-  </div>
+<h2>Contact</h2>
+<p>Email: <a href="mailto:oviyagnanasekar08@gmail.com">oviyagnanasekar08@gmail.com</a></p>
+<p>LinkedIn: <a href="https://linkedin.com/in/oviya13">linkedin.com/in/oviya13</a></p>
+<p>GitHub: <a href="https://github.com/Oviya1330">github.com/Oviya1330</a></p>
+<p class="org">&copy; 2026 Oviya Gnanasekar</p>
 </section>
-
-<footer class="footer">
-  <p>© 2025 <span id="footer-name"></span></p>
-</footer>
-
-<script>
-fetch('config.json')
-  .then(res => res.json())
-  .then(data => {
-    // Personal Info
-    document.getElementById('name').textContent = data.personal.name;
-    document.getElementById('title').textContent = data.personal.title;
-    document.getElementById('about-text').textContent = data.personal.description;
-    document.getElementById('email').textContent = data.personal.email;
-    document.getElementById('linkedin').textContent = data.personal.linkedin;
-    document.getElementById('linkedin').href = data.personal.linkedin;
-    document.getElementById('footer-name').textContent = data.personal.name;
-
-    // Experience
-    const expDiv = document.getElementById('experience-list');
-    data.experience.forEach(exp => {
-      const card = document.createElement('div');
-      card.className = 'card';
-      card.innerHTML = `
-        <h3>${exp.company} — ${exp.role}</h3>
-        <p><em>${exp.duration} | ${exp.location}</em></p>
-        <ul>${exp.tasks.map(task => `<li>${task}</li>`).join('')}</ul>
-      `;
-      expDiv.appendChild(card);
-    });
-
-    // Skills
-    const skillsDiv = document.getElementById('skills-grid');
-    data.skills.forEach(skill => {
-      const card = document.createElement('div');
-      card.className = 'card';
-      card.innerHTML = `<h4>${skill.category}</h4><p>${skill.items}</p>`;
-      skillsDiv.appendChild(card);
-    });
-
-    // Projects
-    const projectsDiv = document.getElementById('projects-list');
-    data.projects.forEach(proj => {
-      const card = document.createElement('div');
-      card.className = 'card';
-      card.innerHTML = `
-        <strong>${proj.name}</strong><br/>
-        ${proj.description}<br/>
-        <a href="${proj.link}" target="_blank">GitHub Repository</a>
-      `;
-      projectsDiv.appendChild(card);
-    });
-
-    // Research
-    const researchDiv = document.getElementById('research-list');
-    data.research.forEach(res => {
-      const card = document.createElement('div');
-      card.className = 'card';
-      card.innerHTML = `
-        <strong>${res.title}</strong><br/>
-        ${res.publication}${res.link ? `<br/><a href="${res.link}" target="_blank">${res.link.includes('http') ? 'Link' : ''}</a>` : ''}
-      `;
-      researchDiv.appendChild(card);
-    });
-  });
-</script>
-
+</main>
+</div>
 </body>
 </html>
