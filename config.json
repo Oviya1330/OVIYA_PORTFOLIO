@@ -1,67 +1,102 @@
 {
   "personal": {
     "name": "Oviya Gnanasekar",
-    "title": "Data Scientist | Machine Learning | AI | FinTech | Healthcare | Media | Telecom | Analytics",
-    "email": "oviyagnanasekar333@gmail.com",
+    "title": "AI Engineer | Machine Learning Engineer | Generative AI and Agentic Systems",
+    "email": "oviyagnanasekar08@gmail.com",
     "linkedin": "https://www.linkedin.com/in/oviya13/",
-    "description": "I am a Data Scientist with 3+ years of experience building machine learning, deep learning, and data engineering solutions across fintech, digital assets, and enterprise analytics. I specialize in transforming large-scale data into production-ready ML systems using cloud platforms and MLOps best practices."
+    "description": "I am an AI/ML Engineer with 4 years of experience building production generative AI, agentic AI, and machine learning systems in Python for aerospace, healthcare, and enterprise technology. I specialize in Retrieval-Augmented Generation (RAG), multi-agent systems (LangGraph, AutoGen), tool calling and Model Context Protocol (MCP), LLM fine-tuning (QLoRA, PEFT), and LLM evaluation (LLM-as-judge, RAGAS). I am currently embedded with GE Aerospace as a client-facing engineer, shipping LLM-powered data governance products and RAG and predictive maintenance systems on AWS."
   },
   "experience": [
     {
-      "company": "Fidelity Investments",
-      "role": "Data Scientist",
-      "duration": "Aug 2024 – Dec 2025",
-      "location": "Massachusetts, USA",
+      "company": "Wissen Infotech Inc. (Client: GE Aerospace)",
+      "role": "AI Engineer",
+      "duration": "May 2026 – Present",
+      "location": "Remote",
       "tasks": [
-        "Built predictive ML models to forecast blockchain gas fees, congestion, and transaction failure risk across Layer-2 networks.",
-        "Developed scalable ETL pipelines using PySpark, Airflow, Snowflake, AWS S3, and Web3.py.",
-        "Implemented anomaly detection systems to flag abnormal wallet and network activity.",
-        "Designed real-time SQL dashboards to monitor TPS, latency, and gas efficiency."
+        "Architected a Python RAG platform (LlamaIndex, LangChain, Amazon Bedrock) over 15,000+ technical manuals using hybrid retrieval (dense vector + BM25), Pinecone, pgvector, and Cohere Rerank; serves 350+ daily active engineers at sub-200 ms latency and cut query resolution from 1–2 days to under 4 hours.",
+        "Built Process Builder, a multimodal extraction pipeline that converts large PDFs, scans, diagrams, and tables into machine-readable business process definitions using LLMs and Pydantic structured outputs at 0.88 field-level F1, reducing documentation effort from 8 hours to 2 hours per process.",
+        "Automated data governance workflows with LLM-powered engines that extract Critical Data Elements (CDEs) and translate data quality standards into executable validation rules across 8 quality dimensions, covering 350+ CDEs and 60+ datasets and cutting rule authoring from 12 hours to 2 hours per dataset.",
+        "Developed Data Contract Studio features that auto-generate Open Data Contract Standard (ODCS) v3.1 contracts covering schema, semantics, data quality, and SLAs, standardizing data handoffs across 6 teams and 25+ data products.",
+        "Orchestrated multi-agent workflows with LangGraph and AutoGen, plus tool calling and MCP tool servers, for FAA compliance document review; reduced review cycles from 3 weeks to 4 days across 4 programs with AI governance guardrails and hallucination mitigation.",
+        "Fine-tuned Llama 3.1 on 320K maintenance logs with QLoRA (PEFT), raising fault-classification F1 from 0.67 to 0.82 across 6 turbine engine categories; established LLMOps with LLM-as-judge evaluation, RAGAS retrieval scoring, LangSmith prompt versioning, and 4-bit quantization.",
+        "Productionized predictive maintenance on Amazon SageMaker, pairing XGBoost with LSTM networks to detect turbine anomalies 48 hours in advance across 400+ engine components (est. $1.1M annual downtime reduction); CI/CD with GitHub Actions, AWS CodePipeline, and SageMaker Model Registry to Kubernetes cut release cycles from 14 days to 3 days."
       ]
     },
     {
-      "company": "C10 Labs",
-      "role": "Data Scientist",
-      "duration": "Mar 2024 – Jul 2024",
-      "location": "Massachusetts, USA",
+      "company": "Magellan Health",
+      "role": "Machine Learning Engineer",
+      "duration": "May 2024 – Aug 2025",
+      "location": "Detroit, MI",
       "tasks": [
-        "Built document ingestion and AI automation pipelines using GCP and Flask.",
-        "Deployed containerized KPI tracking applications for early-stage startups.",
-        "Automated CI/CD pipelines using GitHub Actions.",
-        "Advised startups on MVP development and AI-driven product strategy."
+        "Built clinical NLP models (Hugging Face Transformers, ClinicalBERT) for named entity recognition across 14 clinical entity types in behavioral health notes, processing 90,000+ patient records monthly through HIPAA-compliant pipelines.",
+        "Designed a member risk stratification system with XGBoost and LightGBM ensembles trained on 2 years of claims and encounter data, flagging 8,400 high-risk members for proactive intervention in the first deployment quarter; served via a FastAPI REST API to the EHR integration layer.",
+        "Implemented ML pipelines on Azure ML with MLflow tracking, automated hyperparameter optimization, and PySpark feature engineering over 1.2 TB of monthly data, cutting the model development lifecycle from 6 weeks to 11 days.",
+        "Established model monitoring with Evidently AI drift reports and Azure Monitor alerting, shortening drift response from 3 weeks to 72 hours; deployed Docker inference services on Azure Kubernetes Service handling 80+ requests per minute at peak."
       ]
     },
     {
-      "company": "Accenture",
-      "role": "Junior Data Scientist",
-      "duration": "Jun 2021 – Aug 2023",
+      "company": "Dell Technologies",
+      "role": "Data Scientist",
+      "duration": "Aug 2021 – Jul 2023",
       "location": "India",
       "tasks": [
-        "Led customer churn prediction initiatives using Azure ML, Python, and Power BI.",
-        "Developed and deployed predictive analytics and ML decision frameworks.",
-        "Applied NLP and deep learning models for sentiment analysis and forecasting."
+        "Translated 8 business hypotheses into A/B testing frameworks with SciPy (t-test, chi-square, Mann-Whitney U); findings informed 3 product roadmap decisions contributing to $2.6M in revenue improvement.",
+        "Predicted churn for 3.2M customers with a Random Forest model, recovering $2.0M in annual subscription revenue through targeted retention campaigns.",
+        "Forecasted demand across 40+ global SKUs using ARIMA and Prophet, reducing excess inventory holding costs by $1.8M annually.",
+        "Built ETL pipelines on Apache Spark and Hadoop HDFS, consolidating 14 source systems into one data warehouse and cutting reporting latency from 48 hours to 4 hours for 12 executive stakeholders.",
+        "Automated hardware defect detection with a TensorFlow CNN and OpenCV, flagging 280 defective units per 8-hour shift and reducing manual inspection staffing from 24 FTE to 8 FTE."
       ]
     }
   ],
   "skills": [
     {
-      "category": "Machine Learning & AI",
-      "items": "Regression, Classification, Clustering, Time Series, Anomaly Detection, NLP, LLMs, RAG, Transformers, CNN, RNN"
+      "category": "Python & Programming",
+      "items": "Python, SQL, PySpark, Pandas, NumPy, SciPy, Pydantic, FastAPI, REST APIs, OpenCV"
     },
     {
-      "category": "Data Engineering & MLOps",
-      "items": "Airflow, Spark, Databricks, Snowflake, Kafka, Docker, Kubernetes, CI/CD"
+      "category": "Generative & Agentic AI",
+      "items": "LLMs, RAG, Agentic AI, Multi-Agent Systems, Model Context Protocol (MCP), Tool Calling, Function Calling, Prompt Engineering, Structured Outputs, Multimodal Document Extraction, Hybrid Retrieval, Semantic Search"
     },
     {
-      "category": "Cloud & Tools",
-      "items": "AWS, Azure, GCP, Power BI, Tableau, SQL, Python, PySpark"
+      "category": "LLM Fine-Tuning, Evaluation & LLMOps",
+      "items": "QLoRA, PEFT, LLM Evaluation, LLM-as-Judge, RAGAS, LangSmith, Hallucination Mitigation, AI Guardrails, Model Quantization, LLMOps"
+    },
+    {
+      "category": "ML & AI Frameworks",
+      "items": "PyTorch, TensorFlow, Hugging Face Transformers, LangChain, LangGraph, LlamaIndex, AutoGen, XGBoost, LightGBM, Scikit-learn, spaCy"
+    },
+    {
+      "category": "Cloud & MLOps",
+      "items": "AWS (SageMaker, Bedrock), Azure (Azure ML, AKS), GCP, Databricks, Docker, Kubernetes, MLflow, CI/CD, GitHub Actions"
+    },
+    {
+      "category": "Data Governance & Data Engineering",
+      "items": "AI Governance, Responsible AI, Data Quality Rules, Data Contracts, ODCS, Critical Data Elements (CDE), Data Lineage, ETL Pipelines, Apache Spark, Hadoop"
+    },
+    {
+      "category": "Databases & Vector Search",
+      "items": "Pinecone, pgvector, FAISS, ChromaDB, Vector Embeddings, PostgreSQL, MongoDB, Elasticsearch"
+    },
+    {
+      "category": "ML Domains & Methods",
+      "items": "NLP, Clinical NLP, Computer Vision, Predictive Modeling, Predictive Maintenance, Time Series Forecasting, A/B Testing, Feature Engineering, Model Monitoring, Drift Detection"
     },
     {
       "category": "Certifications",
-      "items": "AWS AI Practitioner, Microsoft Azure Data Engineer, LEAD 360"
+      "items": "AWS Certified Machine Learning Engineer – Associate (Feb 2026 – Feb 2029), AWS Certified AI Practitioner (Mar 2025 – Mar 2028)"
     }
   ],
   "projects": [
+    {
+      "name": "Real-Time Sensitive Data Redaction System",
+      "description": "Open-source, context-aware Python system that processes videos and screen recordings frame by frame, detects sensitive text such as credentials and API keys through OCR, and redacts only the sensitive regions while preserving video quality.",
+      "link": ""
+    },
+    {
+      "name": "WishON: Offline Accessibility Assistant",
+      "description": "Fully offline, on-device multimodal mobile app built on Gemma 3n (Google AI Edge, MediaPipe) that describes scenes and obstacles for visually impaired users and captions speech and ambient sound for hearing-impaired users, with multilingual support and crisis detection.",
+      "link": ""
+    },
     {
       "name": "End-to-End Price Predictor (MLOps)",
       "description": "Real-world ML pipeline covering data preprocessing, feature engineering, experimentation, tracking, and deployment.",
